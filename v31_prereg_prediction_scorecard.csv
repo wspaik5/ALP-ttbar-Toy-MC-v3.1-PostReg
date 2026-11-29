@@ -1,0 +1,10 @@
+ID,Description,Criterion,Tier,Value,Std,Detail,Result
+A1,λ_pos-removed have elevated Δχ²_z (D1 replication),mean ratio > 2.0,Core,2.1616,0.0499,Mean ratio = 2.1616 (N/A: 0 seeds),CONFIRMED
+A2,λ_pos near-band survival ratio (descriptive),R_B reported,Diagnostic,1.0,0.0,Mean R_B = 1.0000,REPORTED
+A3,λ_pos upper-limit proxy degradation bounded,UL ratio < 2.0,Core,1.0374,0.0012,Mean UL ratio = 1.0374,CONFIRMED
+A4,Upper-tail removal sets differ (low overlap),overlap < 10%,Secondary,3.59,0.66,Mean overlap = 3.59%,CONFIRMED
+A5,|λ_pos| correlates positively with Δχ²_z,Spearman ρ > 0.15,Diagnostic,-0.6552,0.0029,Mean ρ = -0.6552,REFUTED
+B1,"Partial ρ(rate, HW | c_i) weaker than marginal at f = 0.25",|ρ_partial| < |ρ_marginal|,Core,-0.2167,0.0018,"ρ_partial = -0.2167, ρ_marginal = 0.7792",CONFIRMED
+B2,C2 remains positive at f = 0.10,"ρ(rate, HW) > 0",Secondary,0.7631,,Mean C2(f=0.10) = 0.7631,CONFIRMED
+B3,C2 weakens at high material: C2(f = 1.00) < C2(f = 0.25),C2(1.00) < C2(0.25),Core,0.7377,,C2(f=1.00) = 0.7377 vs C2(f=0.25) = 0.7792,CONFIRMED
+B4,C2 decreases monotonically across f scan,C2(0.10) ≥ C2(0.25) ≥ C2(0.50) ≥ C2(1.00),Diagnostic,"0.7631, 0.7792, 0.7784, 0.7377",,C2: f=0.1: 0.7631 → f=0.25: 0.7792 → f=0.5: 0.7784 → f=1.0: 0.7377,REFUTED
